@@ -1,0 +1,20 @@
+# 构建产物
+src-tauri/target/
+output/
+
+# 可执行文件与运行时依赖
+*.exe
+ffmpeg.exe
+
+# 运行时数据（用户自己的源、频道表、收藏、体检结果）
+udata.json
+
+# 台标（体积大，自己往 web/logos 里放）
+web/logos/
+
+# 编辑器
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
