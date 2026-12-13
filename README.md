@@ -1,5 +1,12 @@
 # TV直播
 
+<p align="center">
+  <a href="https://github.com/tandiguo/tv-live/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%E4%B8%8B%E8%BD%BD-%E4%BE%BF%E6%90%BA%E7%89%88%20v1.4.8%20%2F%2065.9%20MB-2ea44f?style=for-the-badge" alt="下载便携版"></a>
+</p>
+
+> **不想编译？直接下 [便携版 TVLive-1.4.8-portable-win64.zip](https://github.com/tandiguo/tv-live/releases/download/v1.4.8/TVLive-1.4.8-portable-win64.zip)**（65.9 MB）
+> 解压后双击 `TV直播.exe` 就能用，不用装 .NET、不用装 WebView2 运行时以外的任何东西；`ffmpeg.exe` 必须和它放在同一目录。
+> 全部版本见 [Releases](https://github.com/tandiguo/tv-live/releases)。
 Windows 上用的一个直播源播放器：无边框半透明窗口，左侧抽屉按省份浏览频道，支持 TVBox / FongMi / OK影视 / 影视仓 那类 m3u、txt、json 直播源。
 
 用 **Tauri 2 + Rust** 重写：界面是纯 HTML/CSS/JS，后端是一个用 axum 起的本地服务（`127.0.0.1:47311`），所有请求走本地 HTTP，不依赖任何公网接口。
