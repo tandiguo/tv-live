@@ -1,0 +1,36 @@
+[package]
+name = "tv-live"
+version = "1.4.7"
+description = "TV直播 - 兼容 m3u / TVBox txt / TVBox·FongMi·OK影视·影视仓 直播源配置的桌面客户端"
+authors = ["MR2025"]
+license = "MIT"
+edition = "2021"
+rust-version = "1.77"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-runtime = "2"
+tauri-plugin-dialog = "2"
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "time", "sync"] }
+axum = { version = "0.7", features = ["http1", "tokio", "json", "query"] }
+reqwest = { version = "0.12", features = ["stream"] }
+futures-util = "0.3"
+base64 = "0.22"
+percent-encoding = "2"
+url = "2"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging", "Win32_Graphics_Dwm"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

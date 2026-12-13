@@ -1,0 +1,34 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "TV直播",
+  "version": "1.4.7",
+  "identifier": "com.tvlive.desktop",
+  "build": {
+    "beforeDevCommand": "",
+    "beforeBuildCommand": ""
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": null
+    },
+    "withGlobalTauri": false
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.ico"],
+    "resources": ["../web/**/*"],
+    "copyright": "MIT",
+    "category": "Entertainment",
+    "shortDescription": "TV直播",
+    "longDescription": "TV直播 —— 兼容 m3u / m3u8 / TVBox 通用 txt / TVBox·FongMi·OK影视·影视仓 直播源配置的桌面客户端，支持台标、同名频道多源合并、可用性体检、HLS 代理播放。",
+    "windows": {
+      "nsis": {
+        "languages": ["SimpChinese"],
+        "displayLanguageSelector": false,
+        "installMode": "currentUser"
+      }
+    }
+  }
+}
